@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Calculator</title>
+</head>
+<body>
+
+<center>
+
+    <p id="output" style="border: 2px solid black; width: 250px; height: 40px;"></p>
+
+    <table border="1" cellpadding="20" cellspacing="0">
+
+        <tr>
+            <td onclick="addValue('1')">1</td>
+            <td onclick="addValue('2')">2</td>
+            <td onclick="addValue('3')">3</td>
+            <td onclick="addValue('+')">+</td>
+            <td onclick="addValue('-')">-</td>
+        </tr>
+
+        <tr>
+            <td onclick="addValue('4')">4</td>
+            <td onclick="addValue('5')">5</td>
+            <td onclick="addValue('6')">6</td>
+            <td onclick="addValue('/')">/</td>
+            <td onclick="addValue('*')">*</td>
+        </tr>
+
+        <tr>
+            <td onclick="addValue('7')">7</td>
+            <td onclick="addValue('8')">8</td>
+            <td onclick="addValue('9')">9</td>
+            <td colspan="2" onclick="calculate()">=</td>
+        </tr>
+
+    </table>
+
+</center>
+
+<script src="script.js"></script>
+
+</body>
+</html>
